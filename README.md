@@ -1,1 +1,161 @@
-# Setting-up-a-VM-in-Microsoft-Azure
+This guide documents how to create and configure a Windows Server 2022 Datacenter Azure VM for a lab environment (domain controller–ready setup). It is structured, clean, and reusable for GitHub documentation.
+
+Step 1 – Create a Microsoft Azure Account
+
+Create a free Azure account using the link below:
+
+https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account/
+
+✅ I would recommend selecting free account if you are a beginner!
+
+Step 2 – Azure Portal Dashboard
+
+Once logged in, you should see the Azure portal dashboard. This is your main control panel for all cloud resources.
+
+Step 3 – Navigate to Virtual Machines
+
+You can access VM creation in two ways:
+
+Click the Virtual Machines icon on the dashboard
+
+OR search "Virtual Machines" in the top search bar
+
+⚠️ Do NOT use Virtual Machine Classic (deprecated and unsupported)
+
+Step 4 – Create a New Virtual Machine
+
+Click Create
+
+Select Virtual Machine
+
+Step 5 – Basic Configuration
+
+Only fill in required (*) fields:
+
+Project Details
+
+Subscription: Your chosen payment/subscription
+
+Resource Group: Create new
+
+Example: rg-labtest-1
+
+Instance Details
+
+VM Name: lab-vm
+
+Region: Choose what works for availability
+
+Example: West US 3
+
+Availability Zone: Select one
+
+Recommended: Zone 3
+
+Image (Operating System)
+
+Select:
+
+Windows Server 2022 Datacenter: Azure Edition - x64 Gen2 (Free services eligible)
+
+Step 6 – VM Size, Architecture & Credentials
+Architecture
+
+Select x64
+
+VM Size
+
+Example used:
+
+Standard_E2s_v3
+
+2 vCPUs
+
+16 GB RAM
+
+💡 Pricing looks high, but Azure only bills for actual runtime usage, not idle time.
+
+Administrator Account
+
+Create:
+
+Username
+
+Password
+
+Step 7 – Networking Security
+Inbound Port Rules
+
+Set:
+
+Public inbound ports: None
+
+🔐 This blocks all public internet traffic by default (best practice)
+
+Then click:
+
+Review + Create
+
+Step 8 – Deployment
+
+Azure will validate the configuration and show estimated cost.
+
+Click:
+
+Create
+
+Deployment will begin (takes a few minutes).
+
+Step 9 – Access the VM Resource
+
+When deployment completes:
+
+Click:
+
+Go to resource
+
+This opens the VM dashboard.
+
+Step 10 – Connect to the VM (Secure Access)
+
+Click Connect
+
+Select Connect via Bastion
+
+Bastion provides secure browser-based access without exposing RDP/SSH to the internet
+
+Step 11 – Configure Static Private IP (Domain Controller Prep)
+
+This is required for Active Directory / domain controller stability.
+
+Navigation Path:
+
+VM → Networking → Network settings → Click Network Interface
+
+Then:
+
+Click IP configurations
+
+Select ipconfig1
+
+Change Private IP allocation:
+
+From: Dynamic
+
+To: Static
+
+Save
+
+🧠 Domain controllers must use static IPs to avoid DNS and authentication failures
+
+Step 12 – Connect to Windows Server
+
+Return to VM page → Bastion login
+
+Enter:
+
+VM Username
+
+VM Password
+
+✅ And there you go, you should now have a fully functional windows server VM. 
