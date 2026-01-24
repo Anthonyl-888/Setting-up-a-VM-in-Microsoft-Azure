@@ -1,4 +1,7 @@
-This guide documents how to create and configure a Windows Server 2022 Datacenter Azure VM for a lab environment (domain controller–ready setup). It is structured, clean, and reusable for GitHub documentation.
+## Project Overview
+
+This repository documents the setup of a Windows Server 2022 virtual machine in Microsoft Azure.
+The VM is designed as a lab environment and prepared for Active Directory, DNS, and DHCP services.
 
 Step 1 – Create a Microsoft Azure Account
 
