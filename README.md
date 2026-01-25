@@ -59,6 +59,8 @@ Availability Zone: Select one
 
 Recommended: Zone 3
 
+![Azure dashboard](Screenshots/vm/03-vm.png)
+
 Image (Operating System)
 
 Select:
@@ -90,6 +92,8 @@ Username
 
 Password
 
+![Azure dashboard](Screenshots/vm/04-vm.png)
+
 Step 7 – Networking Security
 Inbound Port Rules
 
@@ -103,6 +107,8 @@ Then click:
 
 Review + Create
 
+![Azure dashboard](Screenshots/vm/05-vm.png)
+
 Step 8 – Deployment
 
 Azure will validate the configuration and show estimated cost.
@@ -112,6 +118,8 @@ Click:
 Create
 
 Deployment will begin (takes a few minutes).
+
+![Azure dashboard](Screenshots/vm/06-vm.png)
 
 Step 9 – Access the VM Resource
 
@@ -123,6 +131,8 @@ Go to resource
 
 This opens the VM dashboard.
 
+![Azure dashboard](Screenshots/vm/07-vm.png)
+
 Step 10 – Connect to the VM (Secure Access)
 
 Click Connect
@@ -131,7 +141,11 @@ Select Connect via Bastion
 
 Bastion provides secure browser-based access without exposing RDP/SSH to the internet
 
+![Azure dashboard](Screenshots/vm/08-vm.png)
+
 Step 11 – Configure Static Private IP (Domain Controller Prep)
+
+![Azure dashboard](Screenshots/vm/09-vm.png)
 
 This is required for Active Directory / domain controller stability.
 
@@ -155,6 +169,8 @@ Save
 
 🧠 Domain controllers must use static IPs to avoid DNS and authentication failures
 
+![Azure dashboard](Screenshots/vm/10-vm.png)
+
 Step 12 – Connect to Windows Server
 
 Return to VM page → Bastion login
@@ -164,6 +180,8 @@ Enter:
 VM Username
 
 VM Password
+
+![Azure dashboard](Screenshots/vm/11-vm.png)
 
 ✅ And there you go, you should now have a fully functional windows server VM. 
 
