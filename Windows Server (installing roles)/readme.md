@@ -23,9 +23,13 @@ In Server Manager, click Manage (top right)
 
 Select Server Manager Properties
 
+![Server_Manager](../Screenshots/Server_Manager/02-Server_Manager.png)
+
 Check “Do not start Server Manager automatically at logon”
 
 Click OK
+
+![Server_Manager](../Screenshots/Server_Manager/03-Server_Manager.png)
 
 Server Manager will no longer open automatically when you log in.
 
@@ -39,9 +43,13 @@ Click Manage
 
 Select Add Roles and Features
 
+![Server_Manager](../Screenshots/Server_Manager/04-Server_Manager.png)
+
 This launches the Add Roles and Features Wizard.
 
 Step 4 – Installation Type & Server Selection
+
+![Server_Manager](../Screenshots/Server_Manager/05-Server_Manager.png)
 
 Click Next on the Before You Begin screen
 
@@ -75,11 +83,15 @@ Accept all warnings and dependencies
 
 Once selected, click Next.
 
+![Server_Manager](../Screenshots/Server_Manager/06-Server_Manager.png)
+
 Step 6 – Select Features
 
 On the Features screen:
 
 Ensure Group Policy Management is checked
+
+![Server_Manager](../Screenshots/Server_Manager/07-Server_Manager.png)
 
 Click Next until you reach the Confirmation page.
 
@@ -91,6 +103,8 @@ Review the selections
 
 Click Install
 
+![Server_Manager](../Screenshots/Server_Manager/08-Server_Manager.png)
+
 The installation process will take a few minutes.
 
 Step 8 – Restart and Verify Installation
@@ -98,6 +112,8 @@ Step 8 – Restart and Verify Installation
 Once installation completes:
 
 Restart the server
+
+![Server_Manager](../Screenshots/Server_Manager/09-Server_Manager.png)
 
 Wait 1–2 minutes
 
@@ -108,3 +124,7 @@ Open Server Manager
 All installed roles should now be visible on the Server Manager dashboard.
 
 To verify functionality, open a few role management consoles (DNS, DHCP, AD tools).
+
+![Server_Manager](../Screenshots/Server_Manager/10-Server_Manager.png)
+
+and perfect, it looks like everything works! I will go in more detail like configuration in other files within this folder!
