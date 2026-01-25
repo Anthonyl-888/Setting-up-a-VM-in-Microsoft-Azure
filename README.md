@@ -15,6 +15,8 @@ Step 2 – Azure Portal Dashboard
 
 Once logged in, you should see the Azure portal dashboard. This is your main control panel for all cloud resources.
 
+![Azure dashboard](screenshots/vm/01-vm.png)
+
 Step 3 – Navigate to Virtual Machines
 
 You can access VM creation in two ways:
