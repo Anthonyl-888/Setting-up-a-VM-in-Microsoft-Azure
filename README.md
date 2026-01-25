@@ -15,7 +15,7 @@ Step 2 – Azure Portal Dashboard
 
 Once logged in, you should see the Azure portal dashboard. This is your main control panel for all cloud resources.
 
-![t](Screenshots/vm/01-vm.png)
+![Azure dashboard](Screenshots/vm/01-vm.png)
 
 Step 3 – Navigate to Virtual Machines
 
@@ -32,6 +32,8 @@ Step 4 – Create a New Virtual Machine
 Click Create
 
 Select Virtual Machine
+
+![Vm](Screenshots/vm/02-vm.png)
 
 Step 5 – Basic Configuration
 
