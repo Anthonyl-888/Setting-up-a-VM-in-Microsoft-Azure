@@ -11,7 +11,7 @@ If Server Manager does not open automatically, you can launch it by searching fo
 💡 At first glance, Windows Server may look very similar to a standard Windows desktop OS.
 If you’ve used Windows before, navigating the interface should feel familiar.
 
-![Server_Manager](Screenshots/Server Manager/01-Server_Manager.png)
+![Server_Manager](Screenshots/Server_Manager/01-Server_Manager.png)
 
 Step 2 – Disable Server Manager Auto-Launch (Optional)
 
