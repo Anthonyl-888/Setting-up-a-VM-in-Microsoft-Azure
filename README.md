@@ -186,3 +186,6 @@ VM Password
 ✅ And there you go, you should now have a fully functional windows server VM. 
 
 NOTE: When you are done using your VM, please make sure to delete it and the resources! Having your VM stopped (dealocated) will still cost you a few dollars per day. The best way to save money is to delete the resource group itself. It can be slightly painful to always reenable it, but not everyone is a bank. 
+
+To continue with installing roles through server manager, please click the link below
+[Windows Server Role Installation](Windows%20Server%20(installing%20roles)/readme.md)
